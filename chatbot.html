@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chat BOT</title>
+
+<link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        <div class="volver" id="btnCerrar">
+            <span class="flecha">←</span> Volver a Inicio
+        </div>
+        <h2>EcoBot</h2>
+    </div>
+
+    <div class="chat-body" id="chatBody"></div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Escribe tu mensaje..." />
+        <button class="btn-enviar" onclick="sendMessage()">➤</button>
+    </div>
+
+</div>
+
+<script src="js/chatbot.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+    const btnCerrar = document.getElementById("btnCerrar");
+
+    if (!btnCerrar) return;
+
+    btnCerrar.addEventListener("click", () => {
+
+        // 🔑 Home según sesión
+        const homeBase = localStorage.getItem("homeBase");
+
+        if (homeBase) {
+            window.location.href = homeBase;
+        } else {
+            // Fallback de seguridad
+            window.location.href = "home.html";
+        }
+    });
+
+});
+
+</script>
+
+</body>
+</html>

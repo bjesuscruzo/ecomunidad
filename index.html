@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio de Sesión - Plataforma WEB</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <div class="pagina-login">
+    
+    <img src="img/ecomunidad.png" alt="Inicio" width="150" height="130">
+    <h1>ECOMUNIDAD</h1>
+
+    <div class="contenedor-login">
+
+      <h2>Inicia Sesión</h2>
+
+      <form id="formLogin">
+
+        <div class="correo-icon">
+          <img src="img/mail.png" class="icon">
+          <input id="correo" type="email" placeholder="Correo electrónico" required>
+        </div>
+
+        <div class="correo-icon">
+          <img src="img/candado.png" class="icon">
+          <input id="password" type="password" placeholder="Contraseña" required>
+        </div>
+
+        <div class="links">
+          <a href="recuperar.html">¿Has olvidado la contraseña?</a>
+        </div>
+
+        <button  id="btnlogin" type="button">Iniciar Sesión</button>
+
+        <div class="info">
+          <span>¿No tienes una cuenta?</span>
+          <a href="registro.html">Crear cuenta nueva</a>
+        </div>
+        <div class="info2">
+<span>O puedes continuar con</span>
+        </div>
+        
+          
+        <div class="social-buttons">
+          
+          <button type="button" class="google-btn">
+            <img src="img/google.png" class="google-icon">Google
+          </button>
+
+          <button type="button" class="facebook-btn">
+            <img src="img/facebook.png" class="facebook-icon">Facebook
+          </button>
+
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  
+ 
+
+</body>
+<script src="js/config.js"></script>
+<script src="js/login.js"></script>
+
+
+</html>

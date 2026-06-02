@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sobre la plataforma</title>
+</head>
+<div class="sobre-plataforma">
+    <link rel="stylesheet" href="css/sobre.css">
+
+    <div class="header">
+        <h2>Sobre la Plataforma</h2>
+        <button class="btn-cerrar" id="btnCerrar">✖</button>
+
+    </div>
+
+    <div class="contenido">
+
+        <img src="img/logo2.png" class="logo-centro">
+
+        <h3 class="bienvenida">Bienvenido a Ecomunidad</h3>
+
+        <p class="texto">
+            El Ecosistema Comunitario de Divulgación y Difusión sobre el Hábitat Sostenible 
+            en Zonas Rurales Semiáridas promueve prácticas sostenibles y conciencia ambiental 
+            en comunidades rurales, brindando información, herramientas y estrategias para 
+            conservar los recursos naturales.
+        </p>
+
+        <img src="img/info1.jpg" class="imagen-grande">
+
+        <p class="texto">
+            La plataforma ofrece noticias, guías de buenas prácticas, retos educativos y 
+            eventos sobre desarrollo sostenible, fomentando la participación activa de la 
+            comunidad y colaboración entre distintos actores locales.
+        </p>
+         <img src="img/info2.jpg" class="imagen-grande">
+    </div>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+    const btnCerrar = document.getElementById("btnCerrar");
+
+    if (!btnCerrar) return;
+
+    btnCerrar.addEventListener("click", () => {
+
+        // 🔑 Home según sesión
+        const homeBase = localStorage.getItem("homeBase");
+
+        if (homeBase) {
+            window.location.href = homeBase;
+        } else {
+            // Fallback de seguridad
+            window.location.href = "home.html";
+        }
+    });
+
+});
+
+</script>
+
+</div>

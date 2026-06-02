@@ -1,0 +1,103 @@
+.terminos-container {
+    width: 100%;
+    min-height: 100vh;
+    background: #FDF3E9; /* fondo crema */
+    overflow-y: auto;
+    font-family: sans-serif;
+}
+
+/* --- HEADER --- */
+.terminos-header {
+    background: #F7CBA0; /* barra beige */
+    padding: 14px 20px;
+    border-bottom: 2px solid #E3B48A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.terminos-header h2 {
+    margin: 0;
+    color: #7D4F2A;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn-cerrar {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #7D4F2A;
+}
+
+/* --- CONTENIDO --- */
+.terminos-contenido {
+    text-align: center;
+    padding: 20px;
+}
+
+.logo-centro {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+}
+
+/* Bloques con título */
+.bloque {
+    margin-top: 25px;
+}
+
+.bloque-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.bloque-titulo h3 {
+    color: #C08A1F;
+    font-size: 22px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.icono {
+    width: 26px;
+    height: 26px;
+}
+
+/* Texto general */
+.texto {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 900px;
+    font-size: 16px;
+    color: #4B4B4B;
+    text-align: justify;
+}
+
+/* Imagen grande como en la captura */
+.imagen-grande {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 18px;
+}
+/* --- GALERÍA DE 4 IMÁGENES --- */
+.galeria {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.img-galeria {
+    width: 24%;
+    aspect-ratio: 16/9;   /* Mantiene forma rectangular como en la captura */
+    object-fit: cover;
+    border-radius: 18px;
+}

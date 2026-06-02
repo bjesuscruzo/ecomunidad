@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="stylesheet" href="css/perfil1.css">
+<title>Perfil</title>
+
+</head>
+<body>
+  <div class="perfil-contenedor">
+    <div class="header">
+    <!-- TITULO PRINCIPAL -->
+    <h1 class="page-title">Perfil</h1>
+    <button class="btn-cerrar" id="btnCerrar">✖</button>
+    </div>
+    <!-- Bloque superior -->
+    <div class="perfil-card">
+       <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" 
+     alt="foto" 
+     class="foto-perfil">
+
+<h2 class="nombre"></h2>
+<p class="correo"></p>
+
+        <p class="ubicacion">Hidalgo, México</p>
+
+        <button class="btn-editar">Editar información</button>
+    </div>
+
+    <!-- Contadores -->
+    <div class="contador-box" aria-label="contadores">
+        <div class="contador-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" class="icono" alt="">
+            <h3>3</h3>
+            <p>Asistencia</p>
+        </div>
+
+        <div class="contador-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/747/747310.png" class="icono" alt="">
+            <h3>5</h3>
+            <p>Eventos</p>
+        </div>
+
+        <div class="contador-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" class="icono" alt="">
+            <h3>2</h3>
+            <p>Retos</p>
+        </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true">Propias</button>
+        <button class="tab" role="tab" aria-selected="false">Colaborativas</button>
+    </div>
+
+    <!-- Actividades -->
+    <h3 class="titulo-actividades">Mis actividades recientes</h3>
+
+  </div>
+</body>
+<script src="js/config.js"></script>
+<script src="js/perfil.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+    const btnCerrar = document.getElementById("btnCerrar");
+
+    if (!btnCerrar) return;
+
+    btnCerrar.addEventListener("click", () => {
+
+        // 🔑 Home según sesión
+        const homeBase = localStorage.getItem("homeBase");
+
+        if (homeBase) {
+            window.location.href = homeBase;
+        } else {
+            // Fallback de seguridad
+            window.location.href = "home.html";
+        }
+    });
+
+});
+
+</script>
+
+
+</html>

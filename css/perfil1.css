@@ -1,0 +1,175 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== FONDO GENERAL ===== */
+body {
+  background-color: #fdf2e6;
+  display: flex;
+  justify-content: center;
+  padding: 30px 15px;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.perfil-contenedor {
+  width: 100%;
+  max-width: 900px;
+   padding: 14px 20px;
+   
+}
+.header{
+  display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn-cerrar {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #7D4F2A;
+}
+/* ===== TITULO ===== */
+.page-title {
+  text-align: center;
+  color: #c8891a;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* ===== TARJETA PERFIL ===== */
+.perfil-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+/* FOTO PERFIL */
+.foto-perfil {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #e5e5e5;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+/* NOMBRE */
+.nombre {
+  font-size: 20px;
+  font-weight: bold;
+  color: #c8891a;
+  margin-bottom: 5px;
+}
+
+/* CORREO */
+.correo {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+/* UBICACION */
+.ubicacion {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 18px;
+}
+
+/* BOTON */
+.btn-editar {
+  background-color: #c8891a;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-editar:hover {
+  background-color: #b17815;
+}
+
+/* ===== CONTADORES ===== */
+.contador-box {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px 10px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+/* ITEM CONTADOR */
+.contador-item {
+  flex: 1;
+}
+
+/* ICONOS */
+.icono {
+  width: 30px;
+  margin-bottom: 6px;
+}
+
+/* NUMERO */
+.contador-item h3 {
+  font-size: 20px;
+  color: #c8891a;
+}
+
+/* TEXTO */
+.contador-item p {
+  font-size: 13px;
+  color: #777;
+}
+
+/* ===== TABS ===== */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* BOTONES TAB */
+.tab {
+  border: 1px solid #c8891a;
+  background: transparent;
+  color: #c8891a;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* TAB ACTIVO */
+.tab.active {
+  background-color: #c8891a;
+  color: #fff;
+}
+
+/* ===== TITULO ACTIVIDADES ===== */
+.titulo-actividades {
+  font-size: 18px;
+  color: #c8891a;
+  margin-top: 15px;
+  text-align: left;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .contador-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

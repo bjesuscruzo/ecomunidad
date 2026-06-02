@@ -1,0 +1,28 @@
+/* FOTO DE PERFIL */
+.foto-perfil {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.foto-perfil img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+  margin-bottom: 8px;
+}
+
+.subir-foto {
+  color: rgb(0, 140, 255);
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.subir-foto:hover {
+  color: blue;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pantalla Eventos</title>
+<link rel="stylesheet" href="../css/eventos.css" />
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+         <div class="volver" onclick="window.location.href='home_investigador.html'">
+            <span class="flecha">←</span> Volver a Inicio
+        </div>
+        <h3>Explora próximos eventos</h3>
+
+        <select id="filtroCategoria">
+            <option value="Todos">Todos los eventos</option>
+            <option value="seminario">seminarios</option>
+            <option value="Taller">Talleres</option>
+            <option value="Conferencia">Conferencias</option>
+            <option value="Foros">Foros</option>
+            <option value="Platicas">Platicas</option>
+            <option value="Congresos">Congresos</option>
+            <option value="Convenciones">Convenciones</option>
+            <option value="Simposios">Simposios</option>
+        
+        </select>
+    </div>
+
+    <!-- CONTENEDOR DE EVENTOS -->
+    <div id="eventosContainer"></div>
+
+
+</div>
+<button class="fixedBtn" onclick="abrirModalEvento()">➕ Crear evento</button>
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+    <div class="modal">
+        <span class="close" onclick="cerrarModal()">✖</span>
+        <img id="modalImg">
+        <h3 id="modalTitulo"></h3>
+        <p id="modalDesc"></p>
+        <p id="modalFecha"></p>
+        <p id="modalLugar"></p>
+        <p id="modalHora"></p>
+    </div>
+</div>
+<!-- MODAL CREAR EVENTO -->
+<div id="modalEvento" class="modal-overlay hidden">
+  <div class="modalBox">
+
+    <h3>Nuevo evento</h3>
+
+    <input id="evTitulo" placeholder="Título del evento">
+
+    <textarea id="evDescripcion" placeholder="Descripción"></textarea>
+
+  
+    <select id="evCategoria">
+  <option value="">Selecciona tipo</option>
+  <option value="seminarios">Seminarios</option>
+  <option value="talleres">Talleres</option>
+  <option value="conferencias">Conferencias</option>
+  <option value="foros">Foros</option>
+  <option value="pláticas">Pláticas</option>
+  <option value="congresos">Congresos</option>
+  <option value="convenciones">Convenciones</option>
+  <option value="simposios">Simposios</option>
+</select>
+
+
+    <input type="date" id="evFechaInicio">
+    <input type="date" id="evFechaFin">
+    <input type="time" id="evHora">
+    <input id="evLugar" placeholder="Lugar del evento">
+
+    <button class="btn-publicar" onclick="crearEvento()">Publicar evento</button>
+    <button class="btn-cancelar" onclick="cerrarModalEvento()">Cancelar</button>
+
+  </div>
+</div>
+
+<script src="../js/eventos.js"></script>
+<script src="../js/publicar_eventos.js"></script>
+  <script src="../js/config.js"></script>
+</body>
+</html>

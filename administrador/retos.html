@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retos STEM</title>
+<link rel="stylesheet" href="css/chatbot.css">
+<link rel="stylesheet" href="css/retos.css">
+</head>
+
+<body>
+<div class="chat-container">
+
+    <!-- HEADER -->
+    <div class="chat-header">
+        <div class="volver" id="btnCerrar"">
+            <span class="flecha">←</span> Volver
+        </div>
+        <h2>Retos STEM</h2>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="chat-body">
+
+        <h3 class="section-title">
+            ¡Diviértete con estos retos que pondrán a prueba tu creatividad!
+        </h3>
+
+        <!-- RETO -->
+        <div class="reto-card">
+            <img src="img/Pantalla de Retos-Juegos/reto1.jpg">
+            <div class="reto-content">
+                <h4>Robot de reciclaje</h4>
+                <p>Construye un robot que clasifique materiales reciclables.</p>
+                <p class="participantes">Participantes: 12</p>
+                <button class="btn-reto">Quiero participar</button>
+            </div>
+        </div>
+
+        <div class="reto-card">
+            <img src="img/Pantalla de Retos-Juegos/reto2.jpg">
+            <div class="reto-content">
+                <h4>Puente de palitos</h4>
+                <p>Diseña un puente con palitos de madera resistente y ligero.</p>
+                <p class="participantes">Participantes: 8</p>
+                <button class="btn-reto">Quiero participar</button>
+            </div>
+        </div>
+
+        <div class="reto-card">
+            <img src="img/Pantalla de Retos-Juegos/reto3.jpg">
+            <div class="reto-content">
+                <h4>Invernadero casero</h4>
+                <p>Crea un mini invernadero para plantas y mide su crecimiento.</p>
+                <p class="participantes">Participantes: 15</p>
+                <button class="btn-reto">Quiero participar</button>
+            </div>
+        </div>
+
+        <!-- JUEGOS -->
+        <h3 class="section-title">Juegos</h3>
+
+        <div class="reto-card">
+            <img src="img/Pantalla de Retos-Juegos/Juegos.png">
+            <div class="reto-content">
+                <h4>Explora nuestra zona de juegos</h4>
+                <p>
+                    Pon a prueba tus conocimientos sobre el ecosistema con juegos
+                    interactivos y educativos. ¡Aprende jugando!
+                </p>
+                <button class="btn-reto" onclick="location.href='https://juegosods.com/juego-del-reciclaje/'">
+                    Ver juegos
+                </button>
+            </div>
+        </div>
+
+    </div>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+    const btnCerrar = document.getElementById("btnCerrar");
+
+    if (!btnCerrar) return;
+
+    btnCerrar.addEventListener("click", () => {
+
+        // 🔑 Home según sesión
+        const homeBase = localStorage.getItem("homeBase");
+
+        if (homeBase) {
+            window.location.href = homeBase;
+        } else {
+            // Fallback de seguridad
+            window.location.href = "home.html";
+        }
+    });
+
+});
+
+</script>
+<script src="js/config.js"></script>
+
+</body>
+</html>

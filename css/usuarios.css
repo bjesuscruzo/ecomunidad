@@ -1,0 +1,98 @@
+/* =========================
+   CONTENEDOR DESKTOP
+========================= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADER USUARIOS
+========================= */
+.header h2 {
+  margin: 0;
+  color: #A36A1F;
+}
+
+/* =========================
+   FILTROS (TABS)
+========================= */
+.filters {
+  display: flex;
+  gap: 12px;
+  padding: 15px 20px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #c9a27b;
+  background: white;
+  color: #A36A1F;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #F7CBA0;
+  font-weight: bold;
+}
+
+/* =========================
+   GRID USUARIOS
+========================= */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* =========================
+   CARD USUARIO
+========================= */
+.user-card {
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  gap: 15px;
+}
+
+.user-avatar img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-name {
+  font-weight: bold;
+  color: #A36A1F;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #666;
+}
+
+.user-info {
+  font-size: 14px;
+  color: #6b6b6b;
+  margin: 5px 0;
+}
+
+.user-role {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #A36A1F;
+  font-weight: bold;
+}
+
+.user-card select {
+  margin-top: 4px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #c9a27b;
+  background: white;
+}

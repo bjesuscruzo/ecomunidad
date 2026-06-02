@@ -1,0 +1,224 @@
+/* HEADER con título centrado */
+.header {
+    position: relative;
+    width: 100%;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #F7CBA0;
+    border-bottom: 2px solid #E3B48A;
+}
+
+/* Botón hamburguesa fijo a la izquierda */
+.hamburger { 
+    position: absolute;
+    left: 15px;
+    cursor: pointer;
+    padding: 10px;
+    background-color: #8a6d2c;
+    color: white;
+    border: none;
+    font-size: 24px;
+    border-radius: 5px;
+}
+
+/* Título centrado */
+.header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #A36A1F;
+    text-align: center;
+}
+  
+   body {
+            font-family: Arial, sans-serif;
+        }
+ .menu {
+    width: 100%;            /* ancho del menú, ajusta según quieras */
+    background: white;
+    display: none;
+    flex-direction: column;    /* 🔥 hace que se acomoden en columna */
+    border: 1px solid #eee;
+}
+
+.menu .item {
+    width: 100%;                 /* 🔥 Empuja el item a todo el ancho */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 14px 20px;
+    border-bottom: 1px solid #f0f0f0;
+
+    text-decoration: none;
+    color: #8a6d2c;
+    font-size: 16px;
+
+    box-sizing: border-box;      /* 🔥 Evita que el padding reduzca el espacio */
+}
+
+
+.menu .item:last-child {
+    border-bottom: none;
+}
+
+.menu .left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu .icon {
+    width: 22px;
+    height: 22px;
+}
+
+.menu .arrow {
+    font-size: 18px;
+    color: #c18a1d;           /* flecha dorada */
+}
+
+/* 🔴 cerrar sesión */
+.menu .logout {
+    color: red;
+}
+
+        .hamburger {
+            cursor: pointer;
+            padding: 10px;
+            background-color: #8a6d2c;
+            color: white;
+            border: none;
+            font-size: 24px;
+        }
+  
+  body{
+    margin: 0;
+    padding: 0;
+    background: #FDF3E9;
+    font-family: sans-serif;
+}
+.header {
+    background: #F7CBA0;
+    padding: 15px 20px;
+    border-bottom: 2px solid #E3B48A;
+}
+.header h2 {
+    margin: 0;
+    color: #A36A1F;
+}/* Contenedor del slider */
+.slider-container {
+    position: relative;
+    width: 30%;
+    max-width: 500px;
+    margin: 30px auto;
+    overflow: hidden;
+}
+
+/* Pista (track) que contiene todos los slides */
+.slider-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Cada slide */
+.slide {
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Imagen del slide — evita recortes */
+.slide img {
+    width: 100%;
+    height: auto;            /* Mantiene proporción */
+    object-fit: contain;     /* 👈 Evita cortes */
+    border-radius: 15px;
+}
+
+/* Título */
+.slide-title {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #C18A1A;
+}
+
+/* Flechas */
+.btn-arrow {
+    position: absolute;
+    top: 45%;
+    z-index: 999;
+
+    background: #ffffffd0;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    padding: 5px 12px;
+    border-radius: 10px;
+    color: #C18A1A;
+}
+
+.btn-left {
+    left: 10px;
+}
+
+.btn-right {
+    right: 10px;
+}
+/* Botón flotante Chatbot */
+.chatbot-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-color: #8a6d2c;
+    color: white;
+
+    font-size: 26px;
+    cursor: pointer;
+
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Efecto hover */
+.chatbot-btn:hover {
+    background-color: #6f561f;
+    transform: scale(1.1);
+    transition: 0.2s ease;
+}
+
+.notificacion-icon {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+}
+
+.punto-rojo {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 9px;
+    height: 9px;
+    background-color: red;
+    border-radius: 50%;
+    display: none;
+}
+

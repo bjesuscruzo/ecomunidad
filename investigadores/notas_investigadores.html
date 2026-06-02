@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publicaciones</title>
+  <link rel="stylesheet" href="../css/notas.css">
+</head>
+
+<body>
+
+  <div class="notas">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h2>Publicaciones</h2>
+      <button class="btn-cerrar" onclick="location.href='home_investigador.html'">✖</button>
+    </div>
+
+    <!-- CONTENEDOR DE BOLETINES -->
+    <main id="noticiasContainer"></main>
+
+    <!-- BOTÓN FLOTANTE -->
+    <button class="fixedBtn" onclick="abrirModal()">➕ Crear publicación</button>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal hidden">
+      <div class="modalBox">
+
+        <h3>Nueva publicación</h3>
+
+        <input id="titulo" placeholder="Título del boletín">
+
+        <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+        <input type="file" id="imagen" accept="image/*">
+
+
+        <input id="video" placeholder="URL del video (opcional)">
+
+        <button class="btn-publicar" onclick="publicarNoticia()">Publicar boletín</button>
+        <button class="btn-cancelar" onclick="cerrarModal()">Cancelar</button>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="../js/notas.js"></script>
+  <script src="../js/publicar_boletin.js"></script>
+  <script src="../js/config.js"></script>
+</body>
+</html>

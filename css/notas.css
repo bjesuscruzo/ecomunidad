@@ -1,0 +1,233 @@
+.notas {
+    background: #FDF3E9;  /* fondo crema */
+    width: 100%;
+    min-height: 100vh;
+    overflow-y: auto;
+    font-family: sans-serif;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #F7CBA0;
+    border-bottom: 2px solid #E3B48A;
+}
+.header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #A36A1F;
+    text-align: center;
+}
+  body {
+            font-family: Arial, sans-serif;
+        }
+.btn-cerrar {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #7D4F2A;
+     position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+}    
+
+
+/* Cards */
+#noticiasContainer {
+    padding: 10px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    margin: 12px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 14px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #b87700ff;
+    text-align: center;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #4b5563;
+    text-align: justify;
+    margin: 8px 0;
+}
+
+.video-container {
+    margin-top: 10px;
+    height: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.fixedBtn {
+  position: fixed;
+  bottom: 20px;
+  left: 16px;
+  right: 16px;
+  background: #b87700;
+  color: white;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  font-size: 16px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalBox {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.hidden {
+  display: none;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #555;
+  font-weight: 600;
+}
+
+.tab.active {
+  background: #b87700;
+  color: white;
+  border-color: #b87700;
+}
+/* =========================
+   BOTÓN FLOTANTE
+========================= */
+.fixedBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #b8860b;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  transition: all 0.25s ease;
+}
+
+.fixedBtn:hover {
+  background: #9c7308;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   BOTONES MODAL
+========================= */
+.btn-publicar {
+  width: 100%;
+  margin-top: 10px;
+  background: #b8860b;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-publicar:hover {
+  background: #9c7308;
+}
+
+.btn-cancelar {
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border: none;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* =========================
+   MODAL ESTILO APP
+========================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modalBox {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  width: 90%;
+  max-width: 380px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.modalBox input,
+.modalBox textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}

@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+ <link rel="stylesheet" href="css/editar.css">
+<title>Perfil</title>
+</head>
+
+<body>
+<div class="perfil-contenedor">
+
+  <h1 class="page-title">Perfil</h1>
+
+  
+
+    <!-- FOTO -->
+   
+    <!-- INFO -->
+    
+    <form id="formEditar" method="post"   enctype="multipart/form-data">
+
+    <div class="foto-perfil">
+        <img id="preview" src="img/user2.svg" alt="Foto de perfil">
+        <label for="file-upload" class="subir-foto">Cambiar foto de Perfil</label>
+        <input id="file-upload" name="foto_perfil" type="file" accept="image/*" style="display:none;">
+    </div>
+
+    <div class="correo-icon">
+      <img src="img/persona.png" class="icon">
+      <input type="text"  id="nombre"  name="nombre_completo" placeholder="Nombre completo" required>
+    </div>
+
+    <div class="correo-icon">
+      <img src="img/mail.png" class="icon">
+      <input type="email" id="correo" name="correo" placeholder="Correo electrónico" required>
+    </div>
+
+    
+    <div class="correo-icon">
+  <img src="img/persona.png" class="icon">
+  <select id="edad" name="edad" required>
+    <option value="">Selecciona tu edad</option>
+    <option>10</option>
+    <option>11</option>
+    <option>12</option>
+    <option>13</option>
+    <option>14</option>
+    <option>15</option>
+    <option>16</option>
+    <option>17</option>
+    <option>18</option>
+    <option>19</option>
+    <option>20</option>
+    <option>21</option>
+    <option>22</option>
+    <option>23</option>
+    <option>24</option>
+    <option>25</option>
+    <option>26</option>
+    <option>27</option>
+    <option>28</option>
+    <option>29</option>
+    <option>30</option>
+    <option>31</option>
+    <option>32</option>
+    <option>33</option>
+    <option>34</option>
+    <option>35</option>
+    <option>36</option>
+    <option>37</option>
+    <option>38</option>
+    <option>39</option>
+    <option>40</option>
+    <option>41</option>
+    <option>42</option>
+    <option>43</option>
+    <option>44</option>
+    <option>45</option>
+    <option>46</option>
+    <option>47</option>
+    <option>48</option>
+    <option>49</option>
+    <option>50</option>
+    <option>51</option>
+    <option>52</option>
+    <option>53</option>
+    <option>54</option>
+    <option>55</option>
+    <option>56</option>
+    <option>57</option>
+    <option>58</option>
+    <option>59</option>
+    <option>60</option>
+    <option>61</option>
+    <option>62</option>
+    <option>63</option>
+    <option>64</option>
+    <option>65</option>
+    <option>66</option>
+    <option>67</option>
+    <option>68</option>
+    <option>69</option>
+    <option>70</option>
+  </select>
+</div>
+
+<div class="correo-icon">
+  <img src="img/ubicacion.svg" class="icon">
+  <select id="municipio" name="lugar_residencia" required>
+   
+    <option value="">Selecciona tu municipio</option>
+    <option>Acatepec</option>
+    <option>Acatlán</option>
+    <option>Acaxochitlán</option>
+    <option>Actopan</option>
+    <option>Agua Blanca de Iturbide</option>
+    <option>Ajacuba</option>
+    <option>Alfajayucan</option>
+    <option>Almoloya</option>
+    <option>Apan</option>
+    <option>Atitalaquia</option>
+    <option>Atlapexco</option>
+    <option>Atotonilco de Tula</option>
+    <option>Atotonilco el Grande</option>
+    <option>Calnali</option>
+    <option>Cardonal</option>
+    <option>Chapantongo</option>
+    <option>Chapulhuacán</option>
+    <option>Chilcuautla</option>
+    <option>Cuautepec de Hinojosa</option>
+    <option>El Arenal</option>
+    <option>Eloxochitlán</option>
+    <option>Emiliano Zapata</option>
+    <option>Epazoyucan</option>
+    <option>Francisco I. Madero</option>
+    <option>Huasca de Ocampo</option>
+    <option>Huautla</option>
+    <option>Huazalingo</option>
+    <option>Huehuetla</option>
+    <option>Huejutla de Reyes</option>
+    <option>Huichapan</option>
+    <option>Ixmiquilpan</option>
+    <option>Jacala de Ledezma</option>
+    <option>Jaltocán</option>
+    <option>Juárez Hidalgo</option>
+    <option>La Misión</option>
+    <option>Lolotla</option>
+    <option>Metepec</option>
+    <option>Metztitlán</option>
+    <option>Mineral de la Reforma</option>
+    <option>Mineral del Chico</option>
+    <option>Mineral del Monte</option>
+    <option>Mixquiahuala de Juárez</option>
+    <option>Molango</option>
+    <option>Nicolás Flores</option>
+    <option>Nopala de Villagrán</option>
+    <option>Omitlán de Juárez</option>
+    <option>Pachuca de Soto</option>
+    <option>Pisaflores</option>
+    <option>Progreso de Obregón</option>
+    <option>San Agustín Metzquititlán</option>
+    <option>San Agustín Tlaxiaca</option>
+    <option>San Bartolo Tutotepec</option>
+    <option>San Felipe Orizatlán</option>
+    <option>San Salvador</option>
+    <option>Santiago de Anaya</option>
+    <option>Santiago Tulantepec</option>
+    <option>Singuilucan</option>
+    <option>Tasquillo</option>
+    <option>Tecozautla</option>
+    <option>Tenango de Doria</option>
+    <option>Tepeapulco</option>
+    <option>Tepehuacán de Guerrero</option>
+    <option>Tepeji del Río de Ocampo</option>
+    <option>Tepetitlán</option>
+    <option>Tetepango</option>
+    <option>Tezontepec de Aldama</option>
+    <option>Tizayuca</option>
+    <option>Tlahuelilpan</option>
+    <option>Tlahuiltepa</option>
+    <option>Tlanalapa</option>
+    <option>Tlanchinol</option>
+    <option>Tlaxcoapan</option>
+    <option>Tula de Allende</option>
+    <option>Tulancingo de Bravo</option>
+    <option>Xochiatipan</option>
+    <option>Xochicoatlán</option>
+    <option>Yahualica</option>
+    <option>Zacualtipán de Ángeles</option>
+    <option>Zapotlán de Juárez</option>
+    <option>Zempoala</option>
+    <option>Zimapán</option>
+  </select>
+  </div>
+      <!-- BOTONES -->
+      <div class="botones">
+        <button type="submit" class="btn-guardar">Guardar cambios</button>
+        <button type="button" class="btn-cancelar" onclick="location.href='perfil.html'" >Cancelar</button>
+      </div>
+
+    </form>
+  </div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/uploadimg.js"></script>
+<script src="js/editar.js"></script>
+
+</body>
+</html>

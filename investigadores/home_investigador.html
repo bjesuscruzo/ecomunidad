@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Ecomunidad</title>
+  <link rel="stylesheet" href="../css/menustyle.css">
+  <link rel="stylesheet" href="../css/home.css">
+</head>
+
+<body>
+    <div class="header">
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+    <h2>Bienvenido</h2>
+
+    <!-- 🔔 Notificaciones -->
+    <div class="notificacion-icon" onclick="location.href='../notify.html'">
+        🔔
+        <span id="puntoRojo" class="punto-rojo"></span>
+    </div>
+</div>
+
+
+   <div class="menu" id="menu">
+
+    <a class="item" href="../sobre.html">
+        <div class="left">
+            <img src="../img/info.svg" class="icon">
+            <span>Sobre la plataforma</span>
+        </div>
+        <span class="arrow">></span>
+    </a>
+
+    
+
+    <a class="item" href="../terminos.html">
+        <div class="left">
+            <img src="../img/terminos.svg" class="icon">
+            <span>Términos y condiciones</span>
+        </div>
+        <span class="arrow">></span>
+    </a>
+    
+
+    <a class="item logout" id="btnSalir" href="#">
+        <div class="left">
+            <img src="../img/salir.svg" class="icon">
+            <span>Cerrar sesión</span>
+        </div>
+        <span class="arrow logout">></span>
+    </a>
+
+   <a class="item">
+        <div class="left">
+            <img src="../img/close.svg" class="icon">
+            <span onclick="toggleMenu()">Cerrar menu</span>
+        </div>
+        <span class="arrow">></span>
+    </a>
+
+</div>
+    
+
+<div class="slider-container">
+    <button class="btn-arrow btn-left" onclick="moveSlide(-1)">❮</button>
+
+
+   <div class="slider-track" id="track">
+    <div class="slide" onclick="location.href='notas_investigadores.html'">
+        <img src="../img/Pantalla de Inicio/inicio.png" alt="Comunidad">
+        <div class="slide-title">Notas</div>
+    </div>
+<div class="slide" onclick="location.href='../tematicas.html'">
+        <img src="../img/Pantalla de Inicio/tematicas.png" alt="Comunidad">
+        <div class="slide-title">Tematicas</div>
+    </div>
+
+
+    <div class="slide" onclick="location.href='../retos.html'">
+        <img src="../img/Pantalla de Inicio/retos.png" alt="Comunidad">
+        <div class="slide-title">Retos</div>
+    </div>
+    
+     <div class="slide" onclick="location.href='eventos_investigador.html'">
+        <img src="../img/Pantalla de Inicio/eventos.png" alt="Comunidad">
+        <div class="slide-title">Eventos</div>
+    </div>
+
+    <div class="slide" onclick="location.href='../perfil.html'">
+        <img src="../img/Pantalla de Inicio/perfil1.png" alt="Donaciones">
+        <div class="slide-title">Perfil</div>
+    </div>
+
+   
+
+    <script src="../js/config.js"></script>
+
+    
+  
+</div>
+
+
+    <button class="btn-arrow btn-right" onclick="moveSlide(1)">❯</button>
+</div>
+<!-- Botón flotante Chatbot -->
+<!-- Botón flotante Chatbot -->
+<button class="chatbot-btn" onclick="openChatbot()">
+    💬
+</button>
+
+<script>
+let index = 0;
+function moveSlide(direction) {
+    const track = document.getElementById('track');
+    const slides = document.querySelectorAll('.slide');
+    index = (index + direction + slides.length) % slides.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+
+
+<script>
+function openChatbot() {
+    // Opción 1: abrir otra página
+    window.location.href = "../chatbot.html";
+
+    // Opción 2: mostrar un modal (si luego lo haces)
+    // document.getElementById("chatbotModal").style.display = "block";
+}
+</script>
+
+
+<script>
+    // Abrir/cerrar menú
+    function toggleMenu() {
+        const menu = document.getElementById('menu');
+        menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+  // 🟥 Cerrar sesión con confirmación
+document.getElementById("btnSalir").addEventListener("click", function (e) {
+    e.preventDefault();
+
+    const seguro = confirm("¿Estás seguro de que deseas cerrar sesión?");
+
+    if (seguro) {
+        // Eliminar sesión guardada
+        localStorage.clear();
+
+        // Redirigir a login
+        window.location.href = "../index.html";
+    }
+});
+
+</script>
+<script>
+/* =========================================
+   🔔 NOTIFICACIONES - HOME
+   ========================================= */
+
+/* 🚀 Se ejecuta cuando carga el HOME */
+document.addEventListener("DOMContentLoaded", () => {
+    verificarNotificaciones();           // primera verificación
+    setInterval(verificarNotificaciones, 30000); // refresco cada 30s (PRO)
+});
+
+/* =========================================
+   🔄 FUNCIÓN PRINCIPAL
+   ========================================= */
+function verificarNotificaciones() {
+
+    const puntoRojo = document.getElementById("puntoRojo");
+    const correo = localStorage.getItem("correoSesion");
+
+    if (!correo || !puntoRojo) return;
+
+    /* =========================================
+       🌐 AJAX / FETCH  ←←← AQUÍ ESTÁ EL AJAX
+       ========================================= */
+    fetch(`http://localhost/Eco/backend/ApiU.php?api=notificaciones_pendientes&correo=${correo}`)
+        .then(response => response.json())
+        .then(data => {
+
+            /* =========================================
+               🎯 MANEJO DE RESPUESTA
+               ========================================= */
+            if (data.total > 0) {
+                puntoRojo.style.display = "block"; // 🔴 mostrar
+            } else {
+                puntoRojo.style.display = "none";  // ocultar
+            }
+
+        })
+        .catch(error => {
+            console.error("❌ Error al verificar notificaciones:", error);
+        });
+}
+</script>
+
+</body>
+</html>
+

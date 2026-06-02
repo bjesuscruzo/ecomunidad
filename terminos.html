@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Terminos y Condiciones</title>
+</head>
+<div class="terminos-container">
+<link rel="stylesheet" href="css/terminos.css">
+    <!-- ENCABEZADO -->
+    <div class="terminos-header">
+        <h2>Términos y Condiciones</h2>
+    
+        <button class="btn-cerrar" id="btnCerrar">✖</button>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="terminos-contenido">
+
+        <!-- LOGO CENTRO -->
+        <img src="img/ecomunidad.png" class="logo-centro" alt="logo">
+
+        <!-- Sección: Uso de la Plataforma -->
+        <div class="bloque">
+            <div class="bloque-titulo">
+                <img src="img/libro.svg" class="icono">
+                <h3>Uso de la Plataforma</h3>
+            </div>
+
+            <p class="texto">
+                Esta aplicación está diseñada para promover la divulgación sobre el hábitat sostenible en zonas
+                rurales semiáridas. Puedes explorar contenido educativo, participar en retos y eventos, y compartir
+                conocimiento con la comunidad. Se prohíbe el uso con fines comerciales sin autorización.
+            </p>
+
+            <!-- GALERÍA DE 4 IMÁGENES -->
+<div class="galeria">
+    <img src="img/Pantalla de Terminos-condiciones/term1.jpg" class="img-galeria">
+    <img src="img/Pantalla de Terminos-condiciones/term2.png" class="img-galeria">
+    <img src="img/Pantalla de Terminos-condiciones/term3.png" class="img-galeria">
+    <img src="img/Pantalla de Terminos-condiciones/term4.png" class="img-galeria">
+</div>
+
+        </div>
+
+        <!-- Sección: Protección de Datos -->
+        <div class="bloque">
+            <div class="bloque-titulo">
+                <img src="img/escudo.svg" class="icono">
+                <h3>Protección de Datos</h3>
+            </div>
+
+            <p class="texto">
+                Tus datos personales se utilizan únicamente para el funcionamiento de la app y la personalización
+                de tu experiencia. No compartimos información con terceros y aplicamos políticas de seguridad
+                estrictas para proteger tu privacidad.
+            </p>
+        </div>
+
+    </div>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+    const btnCerrar = document.getElementById("btnCerrar");
+
+    if (!btnCerrar) return;
+
+    btnCerrar.addEventListener("click", () => {
+
+        // 🔑 Home según sesión
+        const homeBase = localStorage.getItem("homeBase");
+
+        if (homeBase) {
+            window.location.href = homeBase;
+        } else {
+            // Fallback de seguridad
+            window.location.href = "home.html";
+        }
+    });
+
+});
+
+</script>
+
+</div>

@@ -1,0 +1,157 @@
+/* ===== RESET BÁSICO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== FONDO GENERAL ===== */
+body {
+  background: #fff3e6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* ===== CONTENEDOR PERFIL ===== */
+.perfil-contenedor {
+  width: 100%;
+  max-width: 420px;
+  padding: 25px 20px 35px;
+}
+
+/* ===== TÍTULO ===== */
+.page-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: #b87700;
+  margin-bottom: 20px;
+}
+
+/* ===== FOTO PERFIL ===== */
+.foto-perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.foto-perfil img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #cfcfcf;
+}
+
+/* ===== CAMBIAR FOTO ===== */
+.subir-foto {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #b87700;
+  cursor: pointer;
+}
+
+.subir-foto:hover {
+  text-decoration: underline;
+}
+
+/* ===== FORMULARIO ===== */
+form#formEditar {
+  width: 100%;
+}
+
+/* ===== CAMPOS CON ICONO ===== */
+.correo-icon {
+  position: relative;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+/* ICONO */
+.correo-icon .icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* INPUTS Y SELECTS */
+.correo-icon input,
+.correo-icon select {
+  width: 100%;
+  padding: 14px 16px 14px 50px;
+  border-radius: 18px;
+  border: 1px solid #cfcfcf;
+  font-size: 16px;
+  background: #ffffff;
+  outline: none;
+}
+
+/* SELECT FIX */
+.correo-icon select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+
+/* ===== BOTONES ===== */
+.botones {
+  display: flex;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+/* GUARDAR */
+.btn-guardar {
+  flex: 1;
+  background: #b87700;
+  color: #fff;
+  border: none;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.btn-guardar:hover {
+  background: #d69400;
+}
+
+/* CANCELAR */
+.btn-cancelar {
+  flex: 1;
+  background: #9b9b9b;
+  color: #fff;
+  border: none;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.btn-cancelar:hover {
+  background: #7d7d7d;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 32px;
+  }
+
+  .foto-perfil img {
+    width: 115px;
+    height: 115px;
+  }
+}

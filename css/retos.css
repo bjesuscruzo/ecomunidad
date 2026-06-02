@@ -1,0 +1,52 @@
+.section-title {
+    text-align: center;
+    color: #A36A1F;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* TARJETA DE RETO */
+.reto-card {
+    background: #fff;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.reto-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.reto-content {
+    padding: 15px;
+}
+
+.reto-content h4 {
+    margin: 0;
+    color: #A36A1F;
+}
+
+.reto-content p {
+    font-size: 14px;
+    color: #4B4B4B;
+    margin: 6px 0;
+}
+
+.participantes {
+    font-weight: bold;
+}
+
+/* BOTÓN */
+.btn-reto {
+    background: #C58A1A;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 8px;
+}

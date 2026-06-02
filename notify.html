@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Notificaciones</title>
+</head>
+
+<div class="notificaciones-container">
+<link rel="stylesheet" href="css/notify.css">
+    <!-- HEADER -->
+    <div class="notificaciones-header">
+        <h2>Notificaciones</h2>
+        <button class="btn-cerrar" id="btnCerrar">✖</button>
+
+    </div>
+
+    <div class="lista-notificaciones" id="listaNotificaciones">
+        
+    </div>
+<script src="js/config.js"></script>
+<script src="js/notify.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+    const btnCerrar = document.getElementById("btnCerrar");
+
+    if (!btnCerrar) return;
+
+    btnCerrar.addEventListener("click", () => {
+
+        // 🔑 Home según sesión
+        const homeBase = localStorage.getItem("homeBase");
+
+        if (homeBase) {
+            window.location.href = homeBase;
+        } else {
+            // Fallback de seguridad
+            window.location.href = "home.html";
+        }
+    });
+
+});
+
+</script>
+
+</div>

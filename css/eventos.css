@@ -1,0 +1,206 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #FDF3E9;
+    font-family: sans-serif;
+}
+.container {
+    width: 100%;
+}
+.header {
+    background: #F7CBA0;
+    padding: 15px 20px;
+    border-bottom: 2px solid #E3B48A;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #c9a27b;
+    background: white;
+    color: #A36A1F;
+}
+.event-card {
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.event-img {
+    width: 100%;
+    height: 160px;
+    overflow: hidden; /* importante */
+}
+
+.event-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* CLAVE */
+    display: block;
+}
+
+.event-body {
+    padding: 20px;
+}
+.event-title {
+    font-weight: bold;
+    color: #A36A1F;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+.event-info {
+    color: #6b6b6b;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.btn-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.btn {
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+}
+.btn-ver {
+    background: #F7CBA0;
+    color: #A36A1F;
+}
+.btn-asistir {
+    background: #C58A1A;
+    color: white;
+}
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.modal img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+
+/* =========================
+   BOTÓN FLOTANTE EVENTOS
+========================= */
+.fixedBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #b8860b;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  transition: all 0.25s ease;
+  z-index: 100;
+}
+
+.fixedBtn:hover {
+  background: #9c7308;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   MODAL CREAR EVENTO
+========================= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal-overlay.hidden {
+  display: none;
+}
+
+.modalBox {
+  background: #fff;
+  width: 90%;
+  max-width: 380px;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.modalBox h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.modalBox input,
+.modalBox textarea,
+.modalBox select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* =========================
+   BOTONES MODAL
+========================= */
+.btn-publicar {
+  width: 100%;
+  background: #b8860b;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-publicar:hover {
+  background: #9c7308;
+}
+
+.btn-cancelar {
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border: none;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pantalla Eventos</title>
+<link rel="stylesheet" href="css/eventos.css" />
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+         <div class="volver" onclick="window.location.href='home.html'">
+            <span class="flecha">←</span> Volver a Inicio
+        </div>
+        <h3>Explora próximos eventos</h3>
+
+        <select id="filtroCategoria">
+            <option value="Todos">Todos los eventos</option>
+            <option value="seminario">seminarios</option>
+            <option value="Taller">Talleres</option>
+            <option value="Conferencia">Conferencias</option>
+            <option value="Foros">Foros</option>
+            <option value="Platicas">Platicas</option>
+            <option value="Congresos">Congresos</option>
+            <option value="Convenciones">Convenciones</option>
+            <option value="Simposios">Simposios</option>
+        
+        </select>
+    </div>
+
+    <!-- CONTENEDOR DE EVENTOS -->
+    <div id="eventosContainer"></div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+    <div class="modal">
+        <span class="close" onclick="cerrarModal()">✖</span>
+        <img id="modalImg">
+        <h3 id="modalTitulo"></h3>
+        <p id="modalDesc"></p>
+        <p id="modalFecha"></p>
+        <p id="modalLugar"></p>
+        <p id="modalHora"></p>
+    </div>
+</div>
+
+<script src="js/eventos.js"></script>
+<script src="js/config.js"></script>
+</body>
+</html>

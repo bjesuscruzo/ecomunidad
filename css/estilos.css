@@ -1,0 +1,227 @@
+body {
+  overflow-y: auto;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #fdf2e6, #fdf2e6);
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* Nuevo contenedor vertical */
+.pagina-login {
+  display: flex;
+  flex-direction: column; /* 🔥 apila los elementos verticalmente */
+  align-items: center;
+}
+
+h1 {
+  color: #b87700;
+  margin-bottom: 25px;
+}
+
+.contenedor-login {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 15px;
+  border:1px solid rgba(255, 255, 255, 0.3);
+    width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-login h2 {
+  color: #000000;
+  margin-bottom: 25px;
+}
+.correo-icon {
+  position: relative;
+  width: 100%;
+}
+.correo-icon input{
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 10px 10px 40px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+/* SELECTS (edad y municipio) con mismo diseño que inputs */
+.correo-icon select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 10px 10px 40px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background-color: #fff;
+  appearance: none;        /* 🔥 elimina estilo nativo */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+   margin: 8px 0;
+}
+
+
+.correo-icon .icon{
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.7;
+}
+
+
+
+
+
+form input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+form button {
+  width: 95%;
+  padding: 10px;
+  background-color: #18a50c;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+form button:hover {
+  background-color: #76ad34;
+}
+/* botones */
+.social-buttons{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 15px 0;
+}
+.social-buttons button{
+  flex: 1;
+}
+.google-btn{
+  background-color: red;
+  color: white;
+  border: 1px solid #dadce0;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+.google-btn img,
+.google-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.google-btn:hover{
+  background-color: orange;
+  color: black;
+}
+.facebook-btn{
+ background-color: #3b579d;
+  color: white;
+  border: 1px solid #dadce0;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+.facebook-btn img,
+.facebook-icon{
+   width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.facebook-btn:hover{
+  background-color: #1875ef;
+  color: black;
+}
+
+
+
+/* --- Enlaces --- */
+.links {
+  margin-top: 15px;
+}
+
+.links a {
+  text-decoration: none;
+ color: rgb(0, 187, 255);
+  font-size: 14px;
+}
+
+.links a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+
+.info{
+
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 5px;
+  margin: 20px 0;
+  margin-top: 5px;
+  color: black;
+  font-size: 14px;
+
+}
+.info span{
+  font-size: 16px;
+  color: black;
+}
+.info a{
+  text-decoration: none;
+  color: rgb(0, 187, 255);
+  font-size: 14px;
+}
+.info a:hover{
+  color: blue;
+  text-decoration: underline;
+}
+.info2{
+
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 5px;
+  margin: 5px 0;
+  margin-top: 5px;
+  color: black;
+  font-size: 14px;
+
+}
+.info2 span{
+  font-size: 16px;
+  color: black;
+}
+
+
+
